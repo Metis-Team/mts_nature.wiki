@@ -4,7 +4,7 @@ As you know, we all have our own coding styles and guidelines which apparently m
 
 # Installation
 
-This page describes how you can setup your development environment for Metis Nature, allowing you to properly build the Metis (mts) Marker mod and utilize file patching.
+This page describes how you can setup your development environment for Metis Nature, allowing you to properly build the Metis (mts) Nature mod and utilize file patching.
 
 ## 1. Requirements
 
