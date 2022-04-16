@@ -1,6 +1,6 @@
 # Coding guidelines
 
-As you know, we all have our own coding styles and guidelines which apparently makes the code only readable for ourselves, if at all. To prevent this issue, and make our lives easier when working on a bigger project together, we must set coding guidelines. And what role model is better than ACE3 or CBA itself? So therefore we're choosing the [ACE3 coding guidelines](https://ace3mod.com/wiki/development/coding-guidelines.html) as our standard. Please read and follow the coding guildlines when making a PR.
+As you know, we all have our own coding styles and guidelines which apparently makes the code only readable for ourselves, if at all. To prevent this issue, and make our lives easier when working on a bigger project together, we must set coding guidelines. And what role model is better than ACE3 or CBA itself? So therefore we're choosing the [ACE3 coding guidelines](https://ace3.acemod.org/wiki/development/coding-guidelines.html) as our standard. Please read and follow the coding guildlines when making a PR.
 
 # Installation
 
